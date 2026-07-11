@@ -1,0 +1,14 @@
+# Python / env
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+jupyter.log
+
+# macOS
+.DS_Store
+
+# Browser "Save Complete" junk (we only need the .html files, not their assets)
+passenger_volume/*_files/
